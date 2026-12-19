@@ -1,7 +1,7 @@
 url: $COBI_MQTT
 status: up
 code: 200
-responseTime: 13
-lastUpdated: 2026-12-18T02:02:39.700Z
+responseTime: 65
+lastUpdated: 2026-12-19T01:57:56.817Z
 startTime: 2022-08-01T19:55:46.000Z
 generator: Upptime <https://github.com/upptime/upptime>
