@@ -1,7 +1,7 @@
 url: $TERMINOS
-status: down
-code: 404
-responseTime: 215
-lastUpdated: 2026-12-22T03:46:59.449Z
+status: up
+code: 200
+responseTime: 77
+lastUpdated: 2026-12-22T18:56:54.579Z
 startTime: 2022-02-15T21:34:10.000Z
 generator: Upptime <https://github.com/upptime/upptime>
